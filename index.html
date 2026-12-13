@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore modelos de casas, conheça plantas de referência e solicite um orçamento para seu projeto.">
+  <meta name="theme-color" content="#173f35">
+  <title>CasaPronta | Encontre o projeto ideal para sua casa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="CasaPronta início">
+      <span class="brand-mark">⌂</span>
+      <span>Casa<span class="brand-light">Pronta</span><small>PROJETOS PARA VIVER BEM</small></span>
+    </a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#inicio">Início</a>
+      <a href="#catalogo">Projetos</a>
+      <a href="#sobre">Sobre</a>
+      <a class="nav-cta" href="#orcamento">Solicitar orçamento</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> SEU PRÓXIMO CAPÍTULO COMEÇA EM CASA</span>
+        <h1>Encontre o projeto<br>que combina com <em>sua vida.</em></h1>
+        <p>Explore ideias de casas, compare estilos e encontre inspiração para transformar seus planos em um novo lar.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#catalogo">Explorar projetos <span>↗</span></a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-avatars"><span>CP</span><span>⌂</span><span>+</span></div>
+          <p><strong>50 modelos para explorar</strong><br><small>Inspire-se e encontre seu ponto de partida.</small></p>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1500&q=90" alt="Casa contemporânea com jardim e fachada moderna">
+        <div class="visual-tag"><span class="tag-dot"></span><div><strong>Seu projeto, seu jeito</strong><small>Ideias para diferentes estilos de vida</small></div></div>
+        <div class="visual-number"><strong>50</strong><span>PROJETOS<br>NO CATÁLOGO</span></div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Diferenciais">
+      <div><b>01</b><span>Inspiração para todos os estilos</span></div>
+      <div><b>02</b><span>Informações para comparar</span></div>
+      <div><b>03</b><span>Contato para solicitar orçamento</span></div>
+    </section>
+
+    <section class="catalog-section section-wrap" id="catalogo">
+      <div class="section-heading">
+        <div><span class="eyebrow">CATÁLOGO CASA PRONTA</span><h2>Projetos que inspiram <em>novos começos.</em></h2><p>Encontre referências para o tamanho de terreno e o estilo que você imagina.</p></div>
+        <span class="catalog-count"><strong id="resultCount">50</strong> projetos disponíveis</span>
+      </div>
+
+      <div class="catalog-tools">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar por nome, estilo ou categoria..." aria-label="Buscar projetos"><kbd>⌕</kbd></label>
+        <div class="filters">
+          <select id="categoryFilter" aria-label="Filtrar categoria">
+            <option value="">Todas as categorias</option><option>Compacta</option><option>Moderna</option><option>Térrea</option><option>Sobrado</option><option>Campo</option>
+          </select>
+          <select id="bedroomFilter" aria-label="Filtrar quartos">
+            <option value="">Quartos</option><option value="2">2 quartos</option><option value="3">3 quartos</option><option value="4">4 quartos ou mais</option>
+          </select>
+          <select id="sortFilter" aria-label="Ordenar projetos">
+            <option value="featured">Mais relevantes</option><option value="area-asc">Menor área</option><option value="area-desc">Maior área</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="active-filters"><span id="filterSummary">Exibindo todos os projetos</span><button id="clearFilters" type="button">Limpar filtros ×</button></div>
+      <div class="project-grid" id="projectGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden><span>⌂</span><h3>Nenhum projeto encontrado</h3><p>Tente alterar os filtros ou buscar por outro termo.</p><button class="button button-primary" id="emptyClear">Limpar filtros</button></div>
+      <div class="load-more-wrap"><button class="button button-outline" id="loadMore">Carregar mais projetos <span>↓</span></button></div>
+    </section>
+
+
+    <section class="about-section section-wrap" id="sobre">
+      <div class="about-image"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85" alt="Interior contemporâneo integrado a área externa"></div>
+      <div class="about-copy"><span class="eyebrow">SOBRE A CASAPRONTA</span><h2>Boas escolhas começam com <em>boas referências.</em></h2><p>A CasaPronta reúne modelos ilustrativos de projetos residenciais para ajudar você a visualizar possibilidades, comparar soluções e planejar seu próximo passo com mais clareza.</p><p class="note"><b>Importante:</b> os modelos do catálogo são referências conceituais. A construção exige projeto adequado ao terreno, legislação local e análise de profissionais habilitados.</p><a href="#catalogo" class="text-link">Conhecer o catálogo <span>→</span></a></div>
+    </section>
+
+    <section class="quote-section" id="orcamento">
+      <div class="quote-inner">
+        <div><span class="eyebrow">VAMOS CONVERSAR?</span><h2>Seu projeto começa<br>com uma <em>boa conversa.</em></h2><p>Conte um pouco sobre o que você procura. Nossa equipe poderá entrar em contato para entender sua necessidade.</p></div>
+        <form class="quote-form" id="quoteForm">
+          <label>Seu nome<input name="name" required placeholder="Como podemos chamar você?"></label>
+          <label>WhatsApp<input name="phone" required inputmode="tel" placeholder="(00) 00000-0000"></label>
+          <label>Projeto de interesse<select name="project" id="quoteProject"><option value="">Selecione um projeto (opcional)</option></select></label>
+          <label>Conte um pouco sobre sua ideia<textarea name="message" rows="3" placeholder="Ex.: terreno 10x25m, 3 quartos..."></textarea></label>
+          <button class="button button-primary button-full" type="submit">Enviar solicitação pelo WhatsApp <span>↗</span></button>
+          <small class="form-disclaimer">Ao enviar, você será direcionado ao WhatsApp para confirmar a mensagem.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#"><span class="brand-mark">⌂</span><span>Casa<span class="brand-light">Pronta</span><small>PROJETOS PARA VIVER BEM</small></span></a>
+    <p>Inspiração para construir o seu próximo capítulo.</p>
+    <span>© <span id="year"></span> CasaPronta. Todos os direitos reservados.</span>
+  </footer>
+
+  <dialog class="project-dialog" id="projectDialog">
+    <button class="dialog-close" id="closeDialog" aria-label="Fechar">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
